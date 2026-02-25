@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/.css">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+<title>Устный счёт — Полная игра</title>
+
+</head>
+<body>
+
+<div class="app">
+  <div class="app__container">
+    <div class="app__content">
+
+      <!-- HEADER -->
+      <header class="header block">
+        <div class="block__container">
+          <div class="block__content header__content">
+            <div class="header__avatar element">
+              <div class="element__container">
+                <div class="element__content">
+                  <div class="avatar">
+                    <svg viewBox="0 0 100 100" class="avatar__img">
+                      <circle cx="50" cy="50" r="40" fill="#f5f5f5"/>
+                      <ellipse cx="50" cy="55" rx="25" ry="30" fill="#ffffff"/>
+                      <circle cx="40" cy="45" r="4"/>
+                      <circle cx="60" cy="45" r="4"/>
+                      <polygon points="50,55 45,65 55,65" fill="#ffb84d"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="header__info element">
+              <div class="element__container">
+                <div class="element__content header__text">
+                  <span class="badge">УСТНЫЙ СЧЁТ</span>
+                  <span class="subtitle">Таблица умножения</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- GAME CONTROLS -->
+      <div class="game-controls block">
+        <div class="block__container">
+          <div class="block__content game-controls__inner">
+            <div class="mode-selector">
+              <button class="btn mode-btn active" data-mode="timed">На время</button>
+              <button class="btn mode-btn" data-mode="free">Без времени</button>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-bar__fill" id="progressFill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TASK -->
+      <section class="task block">
+        <div class="block__container">
+          <div class="block__content task__content">
+            <span class="task__expression" id="taskExpression">7 × 7 =</span>
+            <div class="task__field" id="taskField"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ANSWERS -->
+      <section class="answers block">
+        <div class="block__container">
+          <div class="block__content answers__grid" id="answersGrid"></div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="footer block">
+        <div class="block__container">
+          <div class="block__content footer__menu">
+            <button class="menu-btn">Тренажёры</button>
+            <button class="menu-btn">Тренировки</button>
+            <button class="menu-btn">Меню</button>
+            <a href="logo.html"><button class="menu-btn">Профиль</button></a>
+          </div>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+</div>
+
+<script src="js/3.js"></script>
+    
+</body>
+</html>
+
+</body>
+</html>
